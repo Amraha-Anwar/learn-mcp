@@ -57,7 +57,7 @@ It prints an error with meaningful message along with a suggestion of how you sh
 
 ## Practice
 
-TODO: Amraha writes this
+Practice: 1 B, 2 A, 3 C, 4 C, 5 D, 6 A, 7 D, 8 A, 9 B, 10 B, 11 A, 12 C, 13 B, 14 B, 15 B
 
 ## Reflection
 
