@@ -1,8 +1,8 @@
 # Lesson progress
 
-- Step: 01, hello world (step 00 is done and tagged)
-- Last piece finished: step 01 committed and tagged step-01-done, practice answers saved; live at https://learn-mcp-step-01.amrahaanwar.workers.dev/mcp
-- Tool decisions: get_time with no timezone returns UTC, labelled, and asks for the region; a wrong timezone returns a clear error with a few valid names
-- Next: commit and push the practice line and this file, go over the missed practice questions, then start step 02 (tool design) in a new session
-- Check again: async/await, explain each await in the code; what in get_time made Claude send Asia/Karachi for Lahore; client vs model
-- Commit summary form: `step-01: ...`
+- Step: 03, resources and prompts (steps 00, 01 and 02 are done)
+- Last piece finished: step 02, tool design, live at https://learn-mcp-step-02.amrahaanwar.workers.dev/mcp
+- Tool decisions: a note has customer and text; no status until there is an edit tool; delete_note checks the id; create_note says to use it instead of chat memory
+- Next: go over the missed step 02 practice questions (2 of 15 right), then start step 03 in a new session
+- Check again: labels are promises to the app and never change what a tool does; correcting a note means adding a new one; list_notes finds the id that get_note needs; async/await; client vs model; the missed step 01 practice questions
+- Commit summary form: `step-03: ...`
